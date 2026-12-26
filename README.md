@@ -6,15 +6,21 @@
 
 > 截图在隔离演示数据环境中生成，不包含本机真实会话或配置。
 
-| 驾驶舱总览 / Command Cockpit | 会话考古 / Session Archaeology |
+| 总览封面 / Cover & Setup | Token 账本 / Token Ledger |
 | :---: | :---: |
-| ![驾驶舱总览](docs/screenshots/cockpit.png) | ![会话考古](docs/screenshots/archaeology.png) |
+| ![总览封面](docs/screenshots/01-cover.png) | ![Token 账本](docs/screenshots/02-token-ledger.png) |
+| 工具 Token 份额 / Tool Share | 90 天脉冲热力图 / 90-Day Pulse |
+| ![工具 Token 份额](docs/screenshots/03-tool-share.png) | ![90 天脉冲热力图](docs/screenshots/04-heatmap.png) |
+| 算力消耗排行 / Models & Providers | 项目投入榜 / Top Projects |
+| ![算力消耗排行](docs/screenshots/05-models.png) | ![项目投入榜](docs/screenshots/06-projects.png) |
+| 工具调用与错率 / Tool Telemetry | 会话考古 / Session Archaeology |
+| ![工具调用与错率](docs/screenshots/07-tools.png) | ![会话考古](docs/screenshots/08-archaeology.png) |
 | 会话回放 / Session Replay | Skills 漂移矩阵 / Skills Matrix |
-| ![会话回放](docs/screenshots/session-replay.png) | ![Skills 漂移矩阵](docs/screenshots/skills-matrix.png) |
+| ![会话回放](docs/screenshots/09-session-replay.png) | ![Skills 漂移矩阵](docs/screenshots/10-skills-matrix.png) |
 | MCP 配置体检 / MCP Inspector | Rules Token 预算 / Rules Budget |
-| ![MCP 配置体检](docs/screenshots/inspector-mcp.png) | ![Rules Token 预算](docs/screenshots/inspector-rules.png) |
-| 经验库 / Knowledge Vault | |
-| ![经验库](docs/screenshots/vault.png) | |
+| ![MCP 配置体检](docs/screenshots/11-mcp-inspector.png) | ![Rules Token 预算](docs/screenshots/12-rules-budget.png) |
+| 经验库 / Knowledge Vault | 资产健康总览 / Asset Health |
+| ![经验库](docs/screenshots/13-vault.png) | ![资产健康总览](docs/screenshots/14-asset-health.png) |
 
 ## 五大核心能力
 
