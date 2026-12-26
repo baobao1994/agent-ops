@@ -1,0 +1,17 @@
+{
+  "name": "agent-ops",
+  "private": true,
+  "description": "Local-first AI Agent observability, session archaeology, skills drift matrix, MCP/Rules inspector, and knowledge vault.",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "node -e \"const { spawn } = require('node:child_process'); const specs = [['server', ['--dir', 'server', 'dev']], ['web', ['--dir', 'web', 'dev']]]; const children = []; let stopping = false; const stop = (code = 0) => { if (stopping) return; stopping = true; for (const c of children) { if (c.exitCode === null) c.kill('SIGTERM'); } setTimeout(() => { for (const c of children) { if (c.exitCode === null) c.kill('SIGKILL'); } process.exit(code); }, 2000).unref(); }; for (const [name, args] of specs) { const child = spawn('pnpm', args, { stdio: 'inherit', shell: process.platform === 'win32' }); children.push(child); child.on('error', (err) => { console.error('[dev:' + name + ']', err.message); if (!stopping) stop(1); }); child.on('exit', (code, signal) => { if (!stopping) stop(signal ? 1 : (code ?? 0)); }); } process.on('SIGINT', () => stop(0)); process.on('SIGTERM', () => stop(0));\"",
+    "dev:server": "pnpm --dir server dev",
+    "dev:web": "pnpm --dir web dev",
+    "build": "pnpm --dir server build && pnpm --dir web build",
+    "start": "pnpm --dir server start",
+    "typecheck": "pnpm --dir server typecheck && pnpm --dir web typecheck",
+    "test": "pnpm --dir server test"
+  }
+}
